@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #f4f4f4;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background: #333;
+      padding: 15px;
+      display: flex;
+      justify-content: space-around;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+    }
+
+    .navbar a i {
+      margin-right: 8px;
+    }
+
+    .navbar a:hover {
+      color: #00bcd4;
+    }
+
+    /* CONTENT */
+    .container {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px auto;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .card i {
+      font-size: 40px;
+      color: #00bcd4;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="#"><i class="fa-solid fa-user"></i> About</a>
+    <a href="#"><i class="fa-solid fa-envelope"></i> Contact</a>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="container">
+
+    <div class="card">
+      <i class="fa-solid fa-laptop"></i>
+      <h3>Web Design</h3>
+      <p>Modern and clean design</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-code"></i>
+      <h3>Development</h3>
+      <p>Fast and secure code</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-mobile"></i>
+      <h3>Mobile Friendly</h3>
+      <p>Responsive design</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
